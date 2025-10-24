@@ -1,0 +1,75 @@
+{
+    "idSave": 1076,
+    "isFirstSession": false,
+    "language": "en",
+    "promptDone": false,
+    "money": 1,
+    "newPlayerName": "Hello!",
+    "openLevels": [
+        false,
+        true,
+        false
+    ],
+    "soundValue": 0.11315789818763733,
+    "musicValue": 0.24210526049137116,
+    "languageStr": "",
+    "moneyValue": 7437,
+    "currentCarIndex": 8,
+    "maxDriftPoints": 1819.731689453125,
+    "boughtCars": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true
+    ],
+    "levelsTimeSpent": [
+        31.0,
+        63.0,
+        117.0,
+        78.0,
+        112.0,
+        221.0,
+        79.0,
+        139.0,
+        3.4028234663852887e38
+    ],
+    "levelsTimeSpentStr": [
+        "00:31",
+        "01:03",
+        "01:57",
+        "01:18",
+        "01:52",
+        "03:41",
+        "01:19",
+        "02:19",
+        ""
+    ],
+    "levelsAveragePatience": [
+        72.20531463623047,
+        53.48567199707031,
+        60.363529205322269,
+        50.10356903076172,
+        46.01218032836914,
+        23.830110549926759,
+        38.47593688964844,
+        20.799806594848634,
+        0.0
+    ],
+    "levelsDriftPoints": [
+        404.85565185546877,
+        1819.731689453125,
+        308.8792419433594,
+        380.765869140625,
+        515.4917602539063,
+        369.0406799316406,
+        228.2486114501953,
+        196.4527587890625,
+        0.0
+    ]
+}

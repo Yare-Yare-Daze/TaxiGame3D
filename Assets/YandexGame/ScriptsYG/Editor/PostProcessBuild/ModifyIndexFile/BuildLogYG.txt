@@ -1,0 +1,2 @@
+Build path: /Users/mac/Projects/Yandex_TaxiGame/WGLBuild/REBORNTaxiBuild4
+Build number: 72
